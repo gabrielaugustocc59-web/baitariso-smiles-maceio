@@ -28,3 +28,7 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+- Clinic contact data (address, phone, WhatsApp, hours, Instagram) lives only in src/lib/clinic.ts — single editable source for every section.
+- Single-page site with hash anchors for sections; /privacidade is its own route.
